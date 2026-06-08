@@ -1,0 +1,173 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background:#f8fafc;
+}
+
+.navbar{
+padding:15px 0;
+}
+
+.nav-link{
+font-size:14px;
+margin:0 10px;
+color:#333 !important;
+}
+
+
+.hero-section{
+    padding:100px 0;
+}
+
+.hero-image{
+    max-height:600px;
+}
+
+.search-box{
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 20px 30px rgba(39, 25, 25, 0.08);
+}
+
+.stats-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.stats-card h2{
+    color:#4f46e5;
+    font-weight:700;
+}
+
+.category-card{
+    background:white;
+    padding:40px;
+    text-align:center;
+    border-radius:20px;
+    font-weight:600;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.category-card:hover{
+    transform:translateY(-8px);
+}
+
+.job-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+
+.categor {
+            max-width: 1200px;
+            width: 100%;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        /* Header Styles */
+        .section-title {
+            font-size: 2rem;
+            color: #111827;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .section-subtitle {
+            font-size: 1rem;
+            color: #6b7280;
+            margin-bottom: 40px;
+        }
+
+        /* Grid Layout for Cards */
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        /* Card Styles */
+        .category-card {
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            border-color: #d1d5db;
+        }
+
+        /* Icon Wrapper Styles */
+        .icon-wrapper {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        /* Category Specific Colors */
+        .dev-icon { background-color: #eff6ff; color: #2563eb; }
+        .mkt-icon { background-color: #f0fdf4; color: #16a34a; }
+        .sales-icon { background-color: #fff7ed; color: #ea580c; }
+        .hr-icon { background-color: #faf5ff; color: #9333ea; }
+        .design-icon { background-color: #fff1f2; color: #e11d48; }
+        .support-icon { background-color: #ecfeff; color: #0891b2; }
+
+        /* Typography inside Cards */
+        .category-name {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 6px;
+        }
+
+        .job-count {
+            font-size: 0.875rem;
+            color: #9ca3af;
+        }
+
+        /* Button Style */
+        .view-all-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            color: #2563eb;
+            padding: 12px 24px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .view-all-btn:hover {
+            background-color: #f3f4f6;
+            border-color: #d1d5db;
+        }

@@ -1,0 +1,56 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    background:#f8fafc;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    background:#f8fafc;
+}
+
+.hero-section{
+    padding:100px 0;
+}
+
+.hero-image{
+    max-height:600px;
+}
+
+.search-box{
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.stats-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.stats-card h2{
+    color:#4f46e5;
+    font-weight:700;
+}
+
+.category-card{
+    background:white;
+    padding:40px;
+    text-align:center;
+    border-radius:20px;
+    font-weight:600;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.category-card:hover{
+    transform:translateY(-8px);
+}
+
+.job-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
