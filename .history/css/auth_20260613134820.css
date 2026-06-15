@@ -1,0 +1,597 @@
+/* Navbar */
+
+.navbar{
+    padding:15px 0;
+}
+
+.nav-link{
+    font-weight:500;
+    margin:0 8px;
+    transition:0.3s;
+}
+
+.nav-link.active{
+    color:#2563eb !important;
+    position:relative;
+}
+
+.nav-link.active::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:100%;
+    height:2px;
+    background:#2563eb;
+    border-radius:10px;
+}
+
+/* icons */
+
+.stat-icon{
+    font-size:32px;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.notification-icon{
+    position:relative;
+    font-size:22px;
+    cursor:pointer;
+    color:#374151;
+    transition:.3s;
+}
+
+.notification-icon:hover{
+    color:#2563eb;
+}
+
+.notification-dot{
+    position:absolute;
+    top:2px;
+    right:-2px;
+    width:10px;
+    height:10px;
+    background:red;
+    border-radius:50%;
+    border:2px solid white;
+}
+
+/* profile  dropdown */
+
+.dropdown-menu{
+    min-width:220px;
+    border-radius:15px;
+    padding:10px;
+}
+
+.dropdown-item{
+    padding:12px 15px;
+    border-radius:10px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.dropdown-item:hover{
+    background:#f3f4f6;
+    transform:translateX(3px);
+}
+
+.dropdown-toggle{
+    border-radius:12px;
+    font-weight:600;
+    padding:8px 14px;
+}
+
+/* register page */
+
+/* No Scroll Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body{
+    background:#f8faff;
+    margin:0;
+    min-height:100vh;
+    width:100%;
+    overflow-x:hidden;
+}
+
+.main-wrapper {
+    width: 100%;
+    max-width: 440px; 
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* App Icon Container */
+.app-icon {
+    background: #1a62ff;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px auto;
+    box-shadow: 0 6px 12px rgba(26, 98, 255, 0.15);
+}
+.app-icon svg { width: 22px; height: 22px; }
+
+/* Headings Custom Style */
+.heading-container h1 {
+    font-size: 22px;
+    color: #0f172a;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+.heading-container p {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+/* Custom Step Progress Bar */
+.step-indicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 6px;
+}
+.step-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    font-weight: 500;
+}
+.step-item .icon {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 600;
+}
+.line {
+    height: 2px;
+    width: 35px;
+    background: #e2e8f0;
+}
+.line.filled { background: #10b981; }
+
+/* Step-States Color Logic */
+.step-item.completed .icon { background: #10b981; color: white; }
+.step-item.completed .label { color: #94a3b8; }
+.step-item.content-active .icon { background: #1a62ff; color: white; }
+.step-item.content-active .label { color: #1a62ff; font-weight: 600; }
+.step-item.pending .icon { background: #e2e8f0; color: #94a3b8; }
+.step-item.pending .label { color: #94a3b8; }
+
+/* Compact Registration Form Card */
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px 24px; /* Reduced padding to avoid overflow */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    text-align: left;
+}
+
+/* Step Layout Switch Engine */
+.form-step { display: none; }
+.form-step.current-step { display: block; }
+
+/* Input Elements Spacing Treatment */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px; /* Tight margins to save layout height */
+}
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+label {
+    font-size: 11px;
+    color: #475569;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+input, select {
+    padding: 10px 12px; /* Sleek sleek input sizes */
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 13.5px;
+    color: #1e293b;
+    outline: none;
+    background: #fff;
+}
+input:focus, select:focus {
+    border-color: #1a62ff;
+}
+
+/* OTP Block Elements */
+.otp-heading {
+    text-align: center;
+    display: block;
+    font-size: 13px;
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+.otp-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+.otp-box {
+    width: 44px;
+    height: 46px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+/* Counter & Resend Trigger Zone */
+.timer-zone {
+    text-align: center;
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 18px;
+}
+.timer-zone strong { color: #1a62ff; }
+.resend-link {
+    background: none;
+    border: none;
+    color: #1a62ff;
+    font-weight: 600;
+    cursor: pointer;
+}
+.resend-link.disabled { color: #94a3b8; cursor: not-allowed; }
+
+/* CTA Primary Button Styling */
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: #1a62ff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+.btn-primary:hover { background: #1553db; }
+
+/* Back Navigation Link */
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.demo-footer {
+    font-size: 11px;
+    color: #94a3b8;
+    margin-top: 12px;
+}
+/* succes message */
+/* Success Animation Icon Setup */
+.success-icon-wrapper {
+    background: #ecfdf5;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    animation: scaleUp 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes scaleUp {
+    from { transform: scale(0); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+
+/* login page */
+
+
+
+/* Premium Card Container */
+.card{
+    background:#fff;
+    border-radius:16px;
+    padding:28px 24px;
+    box-shadow:0 20px 40px rgba(0,0,0,.08);
+}
+
+
+/* Unique Dropdown + Input Flex Container */
+.phone-input-container {
+    display: flex;
+    gap: 8px;
+}
+
+.country-select {
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #f8fafc;
+    font-size: 14px;
+    color: #1e293b;
+    outline: none;
+    cursor: pointer;
+}
+
+.phone-input-container input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #1e293b;
+    outline: none;
+}
+input:focus, .country-select:focus {
+    border-color: #1a62ff;
+}
+
+/* Small Subtext */
+.info-text {
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 18px;
+}
+
+/* Switch Page Signup Link */
+.switch-mode {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 13px;
+    color: #64748b;
+}
+.switch-mode a {
+    color: #1a62ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+.switch-mode a:hover { 
+    text-decoration: underline;
+}
+
+.otp-box:focus { border-color: #1a62ff; }
+
+
+/* left */
+.login-container{
+    width:100%;
+    min-height:calc(90vh - 80px);
+    zz
+}
+
+.left-panel{
+    width:60%;
+    padding:25px 35px;
+    background:linear-gradient(
+        135deg,
+        #1d4ed8,
+        #2563eb,
+        #0ea5e9
+    );
+    color:white;
+    overflow-y:auto;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:12px;
+}
+
+.brand-icon{
+    width:50px;
+    height:50px;
+    border-radius:15px;
+    background:rgba(255,255,255,.15);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+}
+
+.brand h2{
+    font-size:32px;
+}
+
+.brand p{
+    opacity:.8;
+}
+
+.hero-content h1{
+    font-size:42px;
+    line-height:1.15;
+    margin-bottom:12px;
+}
+
+.hero-content p{
+    max-width:500px;
+    line-height:1.6;
+    opacity:.9;
+    font-size: 14px;
+}
+
+.job-cards{
+    margin-top:20px;
+}
+
+.job-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(10px);
+    padding:12px 15px;
+    margin-bottom:5px;
+    border-radius:15px;
+}
+
+.job-card span{
+    color:#86efac;
+    font-weight:700;
+}
+.job-card h4{
+    font-size:15px;
+}
+.job-card small{
+    font-size:12px;
+}
+
+.stats{
+    margin-top:10px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+}
+
+.stat-box{
+    background:rgba(255,255,255,.12);
+    padding:12px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.stat-box h3{
+    font-size:40px;
+}
+
+.stat-box span{
+    font-size:13px;
+    opacity:.8;
+}
+
+.right-panel{
+    width:50%;
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.right-panel .main-wrapper{
+    width:100%;
+    max-width:420px;
+}
+
+@media(max-width:991px){
+
+    .left-panel{
+        display:none;
+    }
+
+    .right-panel{
+        width:100%;
+    }
+
+}
+
+
+
+.or-divider{
+    display:flex;
+    align-items:center;
+    margin:20px 0;
+    color:#94a3b8;
+    font-size:13px;
+}
+
+.or-divider::before,
+.or-divider::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:#e2e8f0;
+}
+
+.or-divider span{
+    padding:0 12px;
+}
+
+.browse-btn{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+    width:100%;
+    padding:13px;
+    border:1px solid #e2e8f0;
+    border-radius:10px;
+    text-decoration:none;
+    color:#0f172a;
+    font-weight:500;
+    background:#fff;
+    transition:.3s;
+}
+
+.browse-btn:hover{
+    border-color:#1a62ff;
+    color:#1a62ff;
+}
+
+.new-user{
+    text-align:center;
+    margin-top:18px;
+    font-size:14px;
+    color:#64748b;
+}
+
+.new-user a{
+    color:#1a62ff;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.bottom-divider{
+    height:1px;
+    background:#e2e8f0;
+    margin:22px 0;
+}
+
+.quick-links{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:14px;
+}
+
+.quick-links a{
+    text-decoration:none;
+    color:#64748b;
+    font-size:13px;
+}
+
+.quick-links a:hover{
+    color:#1a62ff;
+}

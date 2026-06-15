@@ -1,0 +1,200 @@
+<section class="apply-section py-5 bg-light">
+    <div class="container">
+        
+        <input type="radio" name="step-state" id="goto-step1" checked class="d-none">
+        <input type="radio" name="step-state" id="goto-step2" class="d-none">
+        <input type="radio" name="step-state" id="goto-step3" class="d-none">
+        <input type="radio" name="step-state" id="goto-step4" class="d-none">
+        <input type="radio" name="step-state" id="goto-success" class="d-none">
+
+        <div class="success-screen-wrapper card border-0 shadow-sm p-5 text-center bg-white align-items-center justify-content-center" style="border-radius: 12px; min-height: 450px;">
+            <div class="success-badge mb-4 d-flex align-items-center justify-content-center text-success" style="width: 80px; height: 80px; background: #e8f5e9; border-radius: 50%; font-size: 2.5rem; margin: 0 auto;">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h2 class="fw-bold text-dark mb-2">Application Submitted!</h2>
+            <p class="text-muted mx-auto mb-4" style="max-width: 500px;">
+                Your application for <strong>Senior React Developer</strong> has been successfully submitted. We will review it shortly.
+            </p>
+            <div class="d-flex gap-3 justify-content-center">
+                <a href="jobs.html" class="btn btn-primary px-4 py-2 fw-semibold" style="border-radius: 8px;">Browse More Jobs</a>
+            </div>
+        </div>
+
+        <div class="form-main-layout-row">
+            
+            <div class="form-left-block">
+                
+                <div class="form-step-header mb-4">
+                    <h4 class="fw-bold text-dark mb-1" style="font-size: 1.5rem;">Apply for Senior React Developer</h4>
+                    <p class="text-muted small mb-0 step-subtitle">
+                        TechCorp Pakistan · 
+                        <span class="txt-s1">Step 1 of 4</span>
+                        <span class="txt-s2">Step 2 of 4</span>
+                        <span class="txt-s3">Step 3 of 4</span>
+                        <span class="txt-s4">Step 4 of 4</span>
+                    </p>
+                </div>
+
+                <div class="progress-tracker-bar mb-5">
+                    <div class="base-line">
+                        <div class="fill-line"></div>
+                    </div>
+                    <div class="indicator-nodes">
+                        <label for="goto-step1" class="node-circle node-1">1</label>
+                        <label for="goto-step2" class="node-circle node-2">2</label>
+                        <label for="goto-step3" class="node-circle node-3">3</label>
+                        <label for="goto-step4" class="node-circle node-4">4</label>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm p-4 p-md-5 bg-white" style="border-radius: 12px;">
+                    <form action="#" method="POST">
+
+                        <div class="step-panel" id="panel-step1">
+                            <h6 class="fw-bold text-dark mb-4">Personal Info</h6>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label small fw-semibold text-dark">Full Name *</label>
+                                    <div class="input-group-custom">
+                                        <i class="fa-regular fa-user icon-leading"></i>
+                                        <input type="text" class="form-control-custom" placeholder="Your full name" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label small fw-semibold text-dark">Email *</label>
+                                    <div class="input-group-custom">
+                                        <i class="fa-regular fa-envelope icon-leading"></i>
+                                        <input type="email" class="form-control-custom" placeholder="your@email.com" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label small fw-semibold text-dark">Phone *</label>
+                                    <div class="input-group-custom">
+                                        <i class="fa-solid fa-phone icon-leading"></i>
+                                        <input type="tel" class="form-control-custom" placeholder="+92 300 1234567" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label small fw-semibold text-dark">City *</label>
+                                    <select class="form-select-custom text-muted" required>
+                                        <option value="" selected disabled>Select city</option>
+                                        <option>Karachi</option>
+                                        <option>Lahore</option>
+                                        <option>Islamabad</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mt-5 text-end">
+                                <label for="goto-step2" class="btn-custom btn-primary-custom d-inline-block">Continue</label>
+                            </div>
+                        </div>
+
+                        <div class="step-panel" id="panel-step2">
+                            <h6 class="fw-bold text-dark mb-4">Professional Info</h6>
+                            <div class="row g-3">
+                                <div class="col-12">
+                                    <label class="form-label small fw-semibold text-dark">Current Job Title *</label>
+                                    <input type="text" class="form-control-custom no-icon" placeholder="e.g. Frontend Developer">
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label small fw-semibold text-dark">Experience *</label>
+                                    <select class="form-select-custom text-muted">
+                                        <option>Fresh</option>
+                                        <option>1-2 Years</option>
+                                        <option>3+ Years</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label small fw-semibold text-dark">Current Salary (PKR)</label>
+                                    <input type="text" class="form-control-custom no-icon" placeholder="e.g. 100,000">
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label small fw-semibold text-dark">Expected Salary (PKR) *</label>
+                                    <input type="text" class="form-control-custom no-icon" placeholder="e.g. 150,000">
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between mt-5">
+                                <label for="goto-step1" class="btn-custom btn-back-custom">Back</label>
+                                <label for="goto-step3" class="btn-custom btn-primary-custom">Continue</label>
+                            </div>
+                        </div>
+
+                        <div class="step-panel" id="panel-step3">
+                            <h6 class="fw-bold text-dark mb-4">CV & Cover Letter</h6>
+                            <div class="row g-3">
+                                <div class="col-12">
+                                    <label class="form-label small fw-semibold text-dark">Upload CV / Resume *</label>
+                                    <div class="upload-dropzone text-center p-5 mb-4 position-relative" style="border: 2px dashed #ccc; background: #fafafa; border-radius: 8px;">
+                                        <input type="file" class="position-absolute top-0 start-0 opacity-0 w-100 h-100" style="cursor: pointer;">
+                                        <i class="fa-solid fa-upload text-muted mb-2" style="font-size: 1.5rem;"></i>
+                                        <div class="small fw-bold text-dark">Click to upload CV (PDF, DOC)</div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label small fw-semibold text-dark">Cover Letter</label>
+                                    <textarea class="form-control-custom no-icon py-3" rows="4" placeholder="Write a cover letter..."></textarea>
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between mt-5">
+                                <label for="goto-step2" class="btn-custom btn-back-custom">Back</label>
+                                <label for="goto-step4" class="btn-custom btn-primary-custom">Continue</label>
+                            </div>
+                        </div>
+
+                        <div class="step-panel" id="panel-step4">
+                            <h6 class="fw-bold text-dark mb-4">Review & Submit</h6>
+                            
+                            <div class="d-flex flex-column gap-3 mb-4">
+                                <div class="p-3 border rounded-3 bg-light" style="font-size: 0.9rem;">
+                                    <div class="fw-bold mb-2"><i class="fa-regular fa-user me-2"></i> Personal Details</div>
+                                    <div class="text-muted">Name: Sachin Yadav | Email: sachin@example.com</div>
+                                </div>
+                                <div class="p-3 border rounded-3 bg-light" style="font-size: 0.9rem;">
+                                    <div class="fw-bold mb-2"><i class="fa-solid fa-briefcase me-2"></i> Professional Details</div>
+                                    <div class="text-muted">Experience: 1-2 Years | Expected Salary: 150,000 PKR</div>
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-content-between mt-5">
+                                <label for="goto-step3" class="btn-custom btn-back-custom">Back</label>
+                                <label for="goto-success" class="btn-custom btn-primary-custom px-4">Submit Application</label>
+                            </div>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+
+            <div class="form-right-sidebar">
+                <div class="card border-0 shadow-sm p-4 sticky-sidebar-card" style="border-radius: 12px; background: #fff;">
+                    <a href="jobs.html" class="text-decoration-none text-muted small fw-semibold d-inline-block mb-4">
+                        <i class="fa-solid fa-arrow-left me-2"></i> Back to Jobs
+                    </a>
+                    
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="bg-primary text-white d-flex align-items-center justify-content-center fw-bold rounded-3 me-3" style="width: 50px; height: 50px; font-size: 1.1rem;">
+                            TC
+                        </div>
+                        <div>
+                            <h5 class="fw-bold text-dark mb-0" style="font-size: 1.05rem;">Senior React Developer</h5>
+                            <small class="text-muted">TechCorp Pakistan</small>
+                        </div>
+                    </div>
+
+                    <div class="small text-secondary mb-4">
+                        <div class="mb-2"><i class="fa-solid fa-location-dot me-2 text-muted"></i> Karachi, Pakistan</div>
+                        <div class="mb-2"><i class="fa-solid fa-wallet me-2 text-muted"></i> PKR 150K - 200K</div>
+                        <div class="mb-2"><i class="fa-solid fa-briefcase me-2 text-muted"></i> Full-time</div>
+                    </div>
+
+                    <h6 class="fw-bold text-dark small mb-2">Requirements</h6>
+                    <ul class="list-unstyled small text-secondary ps-0 mb-0">
+                        <li class="mb-2"><i class="fa-regular fa-circle-check text-success me-2"></i> 3+ years React experience</li>
+                        <li class="mb-2"><i class="fa-regular fa-circle-check text-success me-2"></i> TypeScript proficiency</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>

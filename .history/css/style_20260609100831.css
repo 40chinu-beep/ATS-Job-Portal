@@ -1,0 +1,251 @@
+/* PREMIUM HOME PAGE DESIGN*/
+
+/* Hero Section */
+.hero-section{
+    background: linear-gradient(135deg,#4f46e5 0%,#2563eb 50%,#06b6d4 100%);
+    min-height:90vh;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero-section::before{
+    content:'';
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:rgba(255,255,255,.1);
+    border-radius:50%;
+    top:-150px;
+    right:-100px;
+}
+
+.hero-section::after{
+    content:'';
+    position:absolute;
+    width:350px;
+    height:350px;
+    background:rgba(255,255,255,.08);
+    border-radius:50%;
+    left:-100px;
+    bottom:-100px;
+}
+
+.hero-section h1,
+.hero-section .lead{
+    color:#fff !important;
+}
+
+/* Gradient Text */
+.text-primary-gradient{
+    background:linear-gradient(135deg,#facc15,#f97316);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+/* Navbar */
+.navbar{
+    background:#fff !important;
+    box-shadow:0 8px 30px rgba(0,0,0,.06);
+}
+
+.nav-link{
+    position:relative;
+}
+
+.nav-link::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:3px;
+    background:#4f46e5;
+    transition:.3s;
+}
+
+.nav-link:hover::after{
+    width:100%;
+}
+
+/* Search Box */
+.search-box{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.2);
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+    border-radius:30px;
+    padding:20px;
+}
+
+.search-box input{
+    color:#fff !important;
+}
+
+.search-box input::placeholder{
+    color:rgba(255,255,255,.8);
+}
+
+/* Hero Image */
+.hero-image{
+    max-height:500px;
+    filter:drop-shadow(0 25px 50px rgba(255,255,255,.25));
+}
+
+/* Clients Section */
+.clients-section{
+    background:linear-gradient(180deg,#ffffff,#f8fafc);
+}
+
+.brand-img{
+    max-height:45px;
+    opacity:.7;
+    filter:grayscale(100%);
+    transition:.4s;
+}
+
+.brand-img:hover{
+    opacity:1;
+    filter:grayscale(0);
+    transform:scale(1.15);
+}
+
+/* Category Cards */
+.category-card{
+    background:#fff;
+    border:none;
+    border-radius:24px;
+    box-shadow:0 10px 30px rgba(0,0,0,.06);
+    position:relative;
+    overflow:hidden;
+}
+
+.category-card::before{
+    content:'';
+    position:absolute;
+    left:0;
+    top:0;
+    width:100%;
+    height:5px;
+    background:linear-gradient(90deg,#4f46e5,#06b6d4);
+}
+
+.category-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 25px 50px rgba(79,70,229,.25);
+}
+
+/* Stats Section */
+.stats-section{
+    background:linear-gradient(
+        135deg,
+        #4f46e5,
+        #2563eb,
+        #06b6d4
+    );
+}
+
+.stats-card{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    border:1px solid rgba(255,255,255,.2);
+}
+
+/* Why Section */
+.why-section{
+    background:linear-gradient(
+        180deg,
+        #ffffff,
+        #f8fafc
+    );
+}
+
+.why-card{
+    border-radius:24px;
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+}
+
+.why-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 50px rgba(79,70,229,.15);
+}
+
+/* Footer */
+.main-footer{
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b
+    );
+}
+
+/* Animations */
+.category-card,
+.stats-card,
+.why-card{
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* --- Find Jobs Page Specific Extensions --- */
+.job-list-card {
+    border-radius: 20px;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s;
+    background-color: #ffffff;
+}
+
+.job-list-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(79, 70, 229, 0.08) !important;
+}
+
+.tiny-date {
+    font-size: 0.8rem;
+    color: #94a3b8;
+}
+
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;  
+    overflow: hidden;
+}
+
+.form-check-input:checked {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+
+.form-control:focus, .input-group-text:focus {
+    background-color: #ffffff !important;
+    border: 1px solid var(--primary) !important;
+    box-shadow: none !important;
+}
+.leading-relaxed {
+    line-height: 1.8;
+}
+
+@media(max-width: 768px) {
+    .search-box {
+        border-radius: 24px;
+        padding: 15px;
+    }
+    .section-main-title, .section-title {
+        font-size: 1.8rem;
+    }
+}
+
+

@@ -1,0 +1,14 @@
+:root{
+    --primary:#6366f1;
+    --primary-light:#8b5cf6;
+
+    --gradient:linear-gradient(
+        135deg,
+        #6366f1 0%,
+        #8b5cf6 50%,
+        #06b6d4 100%
+    );
+
+    --dark-bg:#0f172a;
+    --text-dark:#0f172a;
+}

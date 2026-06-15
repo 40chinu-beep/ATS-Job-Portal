@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ATS Job Portal</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            <i class="fa-solid fa-briefcase text-primary"></i>
+            ATS JobPortal
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">
+                        <i class="fa-solid fa-house"></i>
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="jobs.html">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        Search Jobs
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="categories.html">
+                        <i class="fa-solid fa-layer-group"></i>
+                        Categories
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="servies.html">
+                        <i class="fa-solid fa-briefcase"></i>
+                        Services
+                    </a>
+                </li>
+
+                <li class="nav-item me-4">
+                    <a class="nav-link" href="#">
+                        <i class="fa-solid fa-circle-info"></i>
+                        About
+                    </a>
+                </li>
+
+                <li class="nav-item ">
+                    <a class="notification-icon" href="#">
+                        <i class="fa-regular fa-bell">
+                        <span class="notification-dot"></span></i>
+                    </a>
+                </li>
+
+            </ul>
+
+        <div class="dropdown">
+
+            <button class="btn btn-primary dropdown-toggle px-4"
+                    type="button"
+                    data-bs-toggle="dropdown">
+
+                <i class="fa-solid fa-user me-2"></i>
+                Sachin Yadav
+
+            </button>
+
+            <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <i class="fa-regular fa-user me-2"></i>
+                        Profile
+                    </a>
+                </li>
+
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <i class="fa-regular fa-bookmark me-2"></i>
+                        Saved Jobs
+                    </a>
+                </li>
+
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <i class="fa-solid fa-gear me-2"></i>
+                        Settings
+                    </a>
+                </li>
+
+                <li><hr class="dropdown-divider"></li>
+
+                <li>
+                    <a class="dropdown-item text-danger" href="login.html">
+                        <i class="fa-solid fa-right-from-bracket me-2"></i>
+                        Logout
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+        </div>
+    </div>
+</nav>
+
+<!-- search  -->
+<section class="search-page py-5">
+  <div class="container">
+
+        <h1 class="page-title">Find Jobs</h1>
+
+        <p class="page-subtitle">
+            Explore 12+ job opportunities across India
+        </p>
+    
+
+<div class="search-wrapper">
+    <div class="search-input">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Job title, skill, or company...">
+    </div>
+
+    <div class="city-select">
+        <i class="fa-solid fa-location-dot"></i>
+        <select>
+            <option>All Cities</option>
+            <option>Delhi</option>
+            <option>Mumbai</option>
+        </select>
+    </div>
+
+    <button class="filter-btn" type="button" data-bs-toggle="collapse" data-bs-target="#filterCollapsePanel">
+        <i class="fa-solid fa-sliders"></i>
+        Filters
+    </button>
+</div>
+
+<div class="collapse mt-3" id="filterCollapsePanel">
+    <div class="card card-body border-0 shadow-sm p-4 bg-light text-start" style="border-radius: 12px;">
+        <div class="row g-3">
+            
+            <div class="col-md-3 col-sm-6">
+                <label class="form-label small fw-bold text-muted mb-1">Category</label>
+                <select class="form-select text-secondary">
+                    <option selected>All</option>
+                    <option>IT & Software</option>
+                    <option>Design</option>
+                    <option>Marketing</option>
+                </select>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <label class="form-label small fw-bold text-muted mb-1">Job Type</label>
+                <select class="form-select text-secondary">
+                    <option selected>All Types</option>
+                    <option>Full-time</option>
+                    <option>Part-time</option>
+                    <option>Remote</option>
+                </select>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <label class="form-label small fw-bold text-muted mb-1">Experience</label>
+                <select class="form-select text-secondary">
+                    <option selected>All Levels</option>
+                    <option>Fresher</option>
+                    <option>1-3 Years</option>
+                    <option>3-5 Years</option>
+                </select>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <label class="form-label small fw-bold text-muted mb-1">Salary Range</label>
+                <select class="form-select text-secondary">
+                    <option selected>Any Salary</option>
+                    <option>0 - 50K</option>
+                    <option>50K - 100K</option>
+                    <option>100K - 200K</option>
+                </select>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<div class="category-pills mt-4">
+    <!-- <button class="pill active">All</button>
+    <button class="pill">IT & Software</button>
+    <button class="pill">Design</button>
+    <button class="pill">Marketing</button>
+    <button class="pill">Content</button>
+    <button class="pill">HR</button>
+    <button class="pill">Business</button>
+    <button class="pill">Sales</button> -->
+
+    <a class="pill active decoreaciton:">All</a>
+    <a class="pill">IT & Software</a>
+    <a class="pill">Design</a>
+    <a class="pill">Marketing</a>
+    <a class="pill">Content</a>
+    <a class="pill">HR</a>
+    <a class="pill">Business</a>
+    <a class="pill">Sales</a>
+</div>
+
+        <div class="result-top">
+
+            <span>12 jobs found</span>
+
+            <div class="sort-box">
+
+                <label>Sort:</label>
+
+                <select>
+                    <option>Latest</option>
+                    <option>Oldest</option>
+                </select>
+
+            </div>
+
+        </div>
+
+        <div class="job-list-card">
+
+            <div class="company-box">
+
+                <div class="company-logo blue">
+                    TC
+                </div>
+
+                <div>
+
+                    <h4>
+                        Senior React Developer
+
+                        <span class="hot-tag">
+                            🔥 Hot
+                        </span>
+
+                        <span class="type-tag">
+                            Full-time
+                        </span>
+
+                    </h4>
+
+                    <p>TechCorp India</p>
+
+                    <div class="job-meta">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Karachi
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-money-bill"></i>
+                            150K-200K
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-briefcase"></i>
+                            3-5 Years
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-clock"></i>
+                            2 days ago
+                        </span>
+
+                    </div>
+
+                    <div class="skills">
+
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Node.js</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="job-actions">
+
+                <a href="apply/apply-step-1.html" class="apply-btn">
+                    Apply →
+                </a>
+
+                <button class="save-btn">
+                    <i class="fa-regular fa-bookmark"></i>
+                </button>
+
+            </div>
+
+        </div>
+        <div class="job-list-card">
+
+            <div class="company-box">
+
+                <div class="company-logo blue">
+                    TC
+                </div>
+
+                <div>
+
+                    <h4>
+                        Senior React Developer
+
+                        <span class="hot-tag">
+                            🔥 Hot
+                        </span>
+
+                        <span class="type-tag">
+                            Full-time
+                        </span>
+
+                    </h4>
+
+                    <p>TechCorp India</p>
+
+                    <div class="job-meta">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Karachi
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-money-bill"></i>
+                            150K-200K
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-briefcase"></i>
+                            3-5 Years
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-clock"></i>
+                            2 days ago
+                        </span>
+
+                    </div>
+
+                    <div class="skills">
+
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Node.js</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="job-actions">
+
+                <a href="apply/apply-step-1.html" class="apply-btn">
+                    Apply →
+                </a>
+
+                <button class="save-btn">
+                    <i class="fa-regular fa-bookmark"></i>
+                </button>
+
+            </div>
+
+        </div>
+        <div class="job-list-card">
+
+            <div class="company-box">
+
+                <div class="company-logo blue">
+                    TC
+                </div>
+
+                <div>
+
+                    <h4>
+                        Senior React Developer
+
+                        <span class="hot-tag">
+                            🔥 Hot
+                        </span>
+
+                        <span class="type-tag">
+                            Full-time
+                        </span>
+
+                    </h4>
+
+                    <p>TechCorp India</p>
+
+                    <div class="job-meta">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Karachi
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-money-bill"></i>
+                            150K-200K
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-briefcase"></i>
+                            3-5 Years
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-clock"></i>
+                            2 days ago
+                        </span>
+
+                    </div>
+
+                    <div class="skills">
+
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Node.js</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="job-actions">
+
+                <a href="apply/apply-step-1.html" class="apply-btn">
+                    Apply →
+                </a>
+
+                <button class="save-btn">
+                    <i class="fa-regular fa-bookmark"></i>
+                </button>
+
+            </div>
+
+        </div>
+        <div class="job-list-card">
+
+            <div class="company-box">
+
+                <div class="company-logo blue">
+                    TC
+                </div>
+
+                <div>
+
+                    <h4>
+                        Senior React Developer
+
+                        <span class="hot-tag">
+                            🔥 Hot
+                        </span>
+
+                        <span class="type-tag">
+                            Full-time
+                        </span>
+
+                    </h4>
+
+                    <p>TechCorp India</p>
+
+                    <div class="job-meta">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Karachi
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-money-bill"></i>
+                            150K-200K
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-briefcase"></i>
+                            3-5 Years
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-clock"></i>
+                            2 days ago
+                        </span>
+
+                    </div>
+
+                    <div class="skills">
+
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Node.js</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="job-actions">
+
+                <a href="apply/apply-step-1.html" class="apply-btn">
+                    Apply →
+                </a>
+
+                <button class="save-btn">
+                    <i class="fa-regular fa-bookmark"></i>
+                </button>
+
+            </div>
+
+        </div>
+        <div class="job-list-card">
+
+            <div class="company-box">
+
+                <div class="company-logo blue">
+                    TC
+                </div>
+
+                <div>
+
+                    <h4>
+                        Senior React Developer
+
+                        <span class="hot-tag">
+                            🔥 Hot
+                        </span>
+
+                        <span class="type-tag">
+                            Full-time
+                        </span>
+
+                    </h4>
+
+                    <p>TechCorp India</p>
+
+                    <div class="job-meta">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Karachi
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-money-bill"></i>
+                            150K-200K
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-briefcase"></i>
+                            3-5 Years
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-clock"></i>
+                            2 days ago
+                        </span>
+
+                    </div>
+
+                    <div class="skills">
+
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Node.js</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="job-actions">
+
+                <a href="apply/apply-step-1.html" class="apply-btn">
+                    Apply →
+                </a>
+
+                <button class="save-btn">
+                    <i class="fa-regular fa-bookmark"></i>
+                </button>
+
+            </div>
+
+        </div>
+        <div class="job-list-card">
+
+            <div class="company-box">
+
+                <div class="company-logo blue">
+                    TC
+                </div>
+
+                <div>
+
+                    <h4>
+                        Senior React Developer
+
+                        <span class="hot-tag">
+                            🔥 Hot
+                        </span>
+
+                        <span class="type-tag">
+                            Full-time
+                        </span>
+
+                    </h4>
+
+                    <p>TechCorp India</p>
+
+                    <div class="job-meta">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Karachi
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-money-bill"></i>
+                            150K-200K
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-briefcase"></i>
+                            3-5 Years
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-clock"></i>
+                            2 days ago
+                        </span>
+
+                    </div>
+
+                    <div class="skills">
+
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Node.js</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="job-actions">
+
+                <a href="apply/apply-step-1.html" class="apply-btn">
+                    Apply →
+                </a>
+
+                <button class="save-btn">
+                    <i class="fa-regular fa-bookmark"></i>
+                </button>
+
+            </div>
+
+        </div>
+        <div class="job-list-card">
+
+            <div class="company-box">
+
+                <div class="company-logo blue">
+                    TC
+                </div>
+
+                <div>
+
+                    <h4>
+                        Senior React Developer
+
+                        <span class="hot-tag">
+                            🔥 Hot
+                        </span>
+
+                        <span class="type-tag">
+                            Full-time
+                        </span>
+
+                    </h4>
+
+                    <p>TechCorp India</p>
+
+                    <div class="job-meta">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Karachi
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-money-bill"></i>
+                            150K-200K
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-briefcase"></i>
+                            3-5 Years
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-clock"></i>
+                            2 days ago
+                        </span>
+
+                    </div>
+
+                    <div class="skills">
+
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Node.js</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="job-actions">
+
+                <a href="apply/apply-step-1.html" class="apply-btn">
+                    Apply →
+                </a>
+
+                <button class="save-btn">
+                    <i class="fa-regular fa-bookmark"></i>
+                </button>
+
+            </div>
+
+        </div>
+        <div class="job-list-card">
+
+            <div class="company-box">
+
+                <div class="company-logo blue">
+                    TC
+                </div>
+
+                <div>
+
+                    <h4>
+                        Senior React Developer
+
+                        <span class="hot-tag">
+                            🔥 Hot
+                        </span>
+
+                        <span class="type-tag">
+                            Full-time
+                        </span>
+
+                    </h4>
+
+                    <p>TechCorp India</p>
+
+                    <div class="job-meta">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Karachi
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-money-bill"></i>
+                            150K-200K
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-briefcase"></i>
+                            3-5 Years
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-clock"></i>
+                            2 days ago
+                        </span>
+
+                    </div>
+
+                    <div class="skills">
+
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Node.js</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="job-actions">
+
+                <a href="apply/apply-step-1.html" class="apply-btn">
+                    Apply →
+                </a>
+
+                <button class="save-btn">
+                    <i class="fa-regular fa-bookmark"></i>
+                </button>
+
+            </div>
+
+        </div>
+        <div class="job-list-card">
+
+            <div class="company-box">
+
+                <div class="company-logo blue">
+                    TC
+                </div>
+
+                <div>
+
+                    <h4>
+                        Senior React Developer
+
+                        <span class="hot-tag">
+                            🔥 Hot
+                        </span>
+
+                        <span class="type-tag">
+                            Full-time
+                        </span>
+
+                    </h4>
+
+                    <p>TechCorp India</p>
+
+                    <div class="job-meta">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Karachi
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-money-bill"></i>
+                            150K-200K
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-briefcase"></i>
+                            3-5 Years
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-clock"></i>
+                            2 days ago
+                        </span>
+
+                    </div>
+
+                    <div class="skills">
+
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Node.js</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="job-actions">
+
+                <a href="apply/apply-step-1.html" class="apply-btn">
+                    Apply →
+                </a>
+
+                <button class="save-btn">
+                    <i class="fa-regular fa-bookmark"></i>
+                </button>
+
+            </div>
+
+        </div>
+        <div class="job-list-card">
+
+            <div class="company-box">
+
+                <div class="company-logo blue">
+                    TC
+                </div>
+
+                <div>
+
+                    <h4>
+                        Senior React Developer
+
+                        <span class="hot-tag">
+                            🔥 Hot
+                        </span>
+
+                        <span class="type-tag">
+                            Full-time
+                        </span>
+
+                    </h4>
+
+                    <p>TechCorp India</p>
+
+                    <div class="job-meta">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Karachi
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-money-bill"></i>
+                            150K-200K
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-briefcase"></i>
+                            3-5 Years
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-clock"></i>
+                            2 days ago
+                        </span>
+
+                    </div>
+
+                    <div class="skills">
+
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Node.js</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="job-actions">
+
+                <a href="apply/apply-step-1.html" class="apply-btn">
+                    Apply →
+                </a>
+
+                <button class="save-btn">
+                    <i class="fa-regular fa-bookmark"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-lg-4 mb-4">
+
+                <h4>
+                    <i class="fa-solid fa-briefcase"></i>
+                    ATS JobPortal
+                </h4>
+
+                <p>
+                    India's leading job portal connecting
+                    candidates with top employers.
+                </p>
+
+            </div>
+
+            <div class="col-lg-2 col-md-4 mb-4">
+
+                <h5>For Candidates</h5>
+
+                <ul>
+                    <li><a href="#">Browse Jobs</a></li>
+                    <li><a href="#">Job Categories</a></li>
+                    <li><a href="#">Create Account</a></li>
+                </ul>
+
+            </div>
+
+            <div class="col-lg-2 col-md-4 mb-4">
+
+                <h5>Company</h5>
+
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+
+            </div>
+
+            <div class="col-lg-4 col-md-4 mb-4">
+
+                <h5>Contact</h5>
+
+                <p>info@atsjobportal.com</p>
+                <p>+91 9876543210</p>
+                <p>New Delhi, India</p>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="text-center">
+            © 2026 ATS JobPortal. All rights reserved.
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

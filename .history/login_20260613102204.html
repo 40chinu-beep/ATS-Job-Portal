@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Welcome Back</title>
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+<div class="login-container">
+
+    <!-- LEFT PANEL -->
+    <div class="left-panel">
+
+        <div class="brand">
+            <div class="brand-icon">💼</div>
+            <div>
+                <h2>JobPortal</h2>
+                <p>India's #1 Job Platform</p>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <h1>Your Dream Job <br> Is One Step Away</h1>
+
+            <p>
+                Top employers connect directly with candidates.
+                Find opportunities matching your skills.
+            </p>
+        </div>
+
+        <div class="job-cards">
+
+            <div class="job-card">
+                <div>
+                    <h4>Frontend Developer</h4>
+                    <small>Tech Corp</small>
+                </div>
+                <span>₹12 LPA</span>
+            </div>
+
+            <div class="job-card">
+                <div>
+                    <h4>UI/UX Designer</h4>
+                    <small>Creative Studio</small>
+                </div>
+                <span>₹8 LPA</span>
+            </div>
+
+            <div class="job-card">
+                <div>
+                    <h4>Data Analyst</h4>
+                    <small>FinTech</small>
+                </div>
+                <span>₹10 LPA</span>
+            </div>
+
+        </div>
+
+        <div class="stats">
+
+            <div class="stat-box">
+                <h3>12K+</h3>
+                <span>Jobs</span>
+            </div>
+
+            <div class="stat-box">
+                <h3>3.2K+</h3>
+                <span>Companies</span>
+            </div>
+
+            <div class="stat-box">
+                <h3>85K+</h3>
+                <span>Placements</span>
+            </div>
+
+            <div class="stat-box">
+                <h3>94%</h3>
+                <span>Success</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- RIGHT PANEL -->
+    <div class="right-panel">
+
+        <!-- YAHAN TUMHARA PURA EXISTING LOGIN FORM RAHEGA -->
+
+        <div class="main-wrapper">
+
+            <!-- Existing Login Code -->
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+    <script>
+        let interval;
+        
+
+        function validateAndGo(currentStep, nextStep) {
+
+            if (currentStep === 1) {
+
+                const phoneInput = document.getElementById('phone');
+                const phone = phoneInput.value.trim();
+
+                if (phone === '') {
+                    phoneInput.setCustomValidity('Please fill out this field.');
+                    phoneInput.reportValidity();
+                    return;
+                }
+
+                if (!/^\d{10}$/.test(phone)) {
+                    phoneInput.setCustomValidity('Please enter 10-digit numeric number');
+                    phoneInput.reportValidity();
+                    return;
+                }
+
+                phoneInput.setCustomValidity('');
+            }
+
+            goToStep(nextStep);
+        }
+
+        function goToStep(step) {
+            document.querySelectorAll('.form-step').forEach(el => {
+                el.classList.remove('current-step');
+            });
+
+            document.getElementById(`step-${step}`).classList.add('current-step');
+
+            const title = document.getElementById('main-title');
+            const sub = document.getElementById('sub-title');
+            const phoneVal = document.getElementById('phone').value;
+
+            if (step === 1) {
+                title.innerText = "Welcome Back!";
+                sub.innerText = "Enter your phone number to sign in";
+            } else if (step === 2) {
+                title.innerText = "Verify Your Number";
+                sub.innerText = `Enter the code sent to ${phoneVal}`;
+                triggerTimer();
+            }
+        }
+        function moveNext(current, nextFieldId) {
+            if (current.value.length >= 1 && nextFieldId) {
+                document.getElementById(nextFieldId).focus();
+            }
+        }
+
+        function movePrev(event, current) {
+
+            if (event.key === "Backspace") {
+
+                if (current.value === "") {
+
+                    const prev = current.previousElementSibling;
+
+                    if (prev) {
+                        prev.focus();
+                        prev.value = "";
+                    }
+                }
+            }
+        }
+
+        function triggerTimer() {
+            let time = 60;
+            const timerTxt = document.getElementById('countdown-text');
+            const actionBtn = document.getElementById('resend-action');
+            actionBtn.classList.add('disabled');
+            actionBtn.disabled = true;
+            timerTxt.style.display = 'inline';
+
+            clearInterval(interval);
+            interval = setInterval(() => {
+                time--;
+                document.getElementById('timer-sec').innerText = time + 's';
+                if(time <= 0){
+                    clearInterval(interval);
+                    timerTxt.style.display = 'none';
+                    actionBtn.classList.remove('disabled');
+                    actionBtn.disabled = false;
+                }
+            }, 1000);
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ATS Job Portal</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            <i class="fa-solid fa-briefcase text-primary"></i>
+            ATS JobPortal
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">
+                        <i class="fa-solid fa-house"></i>
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link  active" href="jobs.html">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        Search Jobs
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="categories.html">
+                        <i class="fa-solid fa-layer-group"></i>
+                        Categories
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="servies.html">
+                        <i class="fa-solid fa-briefcase"></i>
+                        Services
+                    </a>
+                </li>
+
+                <li class="nav-item me-4">
+                    <a class="nav-link" href="about.html">
+                        <i class="fa-solid fa-circle-info"></i>
+                        About
+                    </a>
+                </li>
+
+                <li class="nav-item ">
+                    <a class="notification-icon" href="#">
+                        <i class="fa-regular fa-bell">
+                        <span class="notification-dot"></span></i>
+                    </a>
+                </li>
+
+            </ul>
+
+        <div class="dropdown">
+
+            <button class="btn btn-primary dropdown-toggle px-4"
+                    type="button"
+                    data-bs-toggle="dropdown">
+
+                <i class="fa-solid fa-user me-2"></i>
+                Sachin Yadav
+
+            </button>
+
+            <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <i class="fa-regular fa-user me-2"></i>
+                        Profile
+                    </a>
+                </li>
+
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <i class="fa-regular fa-bookmark me-2"></i>
+                        Saved Jobs
+                    </a>
+                </li>
+
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <i class="fa-solid fa-gear me-2"></i>
+                        Settings
+                    </a>
+                </li>
+
+                <li><hr class="dropdown-divider"></li>
+
+                <li>
+                    <a class="dropdown-item text-danger" href="#">
+                        <i class="fa-solid fa-right-from-bracket me-2"></i>
+                        Logout
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+        </div>
+    </div>
+</nav>
+
+
+<section class="apply-wrapper">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- Left Sidebar -->
+
+            <div class="col-lg-4">
+
+                <div class="apply-job-card">
+
+                    <div class="company-header">
+
+                        <div class="company-logo">
+                            TC
+                        </div>
+
+                        <div>
+                            <h4>Senior React Developer</h4>
+                            <p>TechCorp India</p>
+                        </div>
+
+                    </div>
+
+                    <div class="job-info">
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Delhi
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-indian-rupee-sign"></i>
+                            ₹8L - ₹15L
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-briefcase"></i>
+                            Full-time
+                        </p>
+
+                    </div>
+
+                    <h6 class="req-title">
+                        Requirements
+                    </h6>
+
+                    <ul class="requirements-list">
+
+                        <li>3+ years React experience</li>
+                        <li>TypeScript proficiency</li>
+                        <li>Node.js knowledge</li>
+                        <li>Git & Agile workflow</li>
+
+                    </ul>
+
+                    <a href="#" class="company-link">
+                        View Company Profile
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Right Form -->
+
+            <div class="col-lg-8">
+                <div class="apply-form-card">
+
+                    <h2>
+                        Apply for Senior React Developer
+                    </h2>
+
+                    <p class="step-text">
+                        TechCorp India · Step 4 of 4
+                    </p>
+
+                    <!-- Progress -->
+
+                    <div class="apply-steps">
+
+                        <div class="apply-step completed">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+
+                        <div class="apply-step completed">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+
+                        <div class="apply-step completed">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+
+                        <div class="apply-step active">
+                            4
+                        </div>
+
+                    </div>
+
+                    <h4 class="mb-4">
+                        Review Your Application
+                    </h4>
+
+                    <!-- Personal Info -->
+
+                    <div class="review-card">
+
+                        <h5>
+                            <i class="fa-solid fa-user"></i>
+                            Personal Information
+                        </h5>
+
+                        <div class="review-grid">
+
+                            <div>
+                                <strong>Full Name</strong>
+                                <p>Sachin Yadav</p>
+                            </div>
+
+                            <div>
+                                <strong>Email</strong>
+                                <p>sachin@gmail.com</p>
+                            </div>
+
+                            <div>
+                                <strong>Phone</strong>
+                                <p>9876543210</p>
+                            </div>
+
+                            <div>
+                                <strong>City</strong>
+                                <p>Delhi</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Professional Info -->
+
+                    <div class="review-card">
+
+                        <h5>
+                            <i class="fa-solid fa-briefcase"></i>
+                            Professional Information
+                        </h5>
+
+                        <div class="review-grid">
+
+                            <div>
+                                <strong>Current Role</strong>
+                                <p>Frontend Developer</p>
+                            </div>
+
+                            <div>
+                                <strong>Experience</strong>
+                                <p>3-5 Years</p>
+                            </div>
+
+                            <div>
+                                <strong>Current Salary</strong>
+                                <p>₹6,00,000</p>
+                            </div>
+
+                            <div>
+                                <strong>Expected Salary</strong>
+                                <p>₹9,00,000</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Resume -->
+
+                    <div class="review-card">
+
+                        <h5>
+                            <i class="fa-solid fa-file-lines"></i>
+                            Documents
+                        </h5>
+
+                        <p class="uploaded-file">
+                            <i class="fa-solid fa-file-pdf"></i>
+                            Resume.pdf
+                        </p>
+
+                    </div>
+
+                    <!-- Confirmation -->
+
+                    <div class="confirm-box ">
+                        <input class="form-control"  type="checkbox" id="agree" required>
+                        <label for="agree" class="form-control">
+                            I confirm that all information provided is accurate and complete.
+                        </label>
+                    </div>
+
+
+                    <!-- Buttons -->
+
+                    <div class="d-flex gap-3 mt-4">
+
+                        <a href="apply-step-3.html" class="btn apply-back-btn">
+                            Back
+                        </a>
+
+                        <a href="application-success.html" class="btn apply-btn flex-grow-1">
+                            Submit Application
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-lg-4 mb-4">
+
+                <h4>
+                    <i class="fa-solid fa-briefcase"></i>
+                    ATS JobPortal
+                </h4>
+
+                <p>
+                    India's leading job portal connecting
+                    candidates with top employers.
+                </p>
+
+            </div>
+
+            <div class="col-lg-2 col-md-4 mb-4">
+
+                <h5>For Candidates</h5>
+
+                <ul>
+                    <li><a href="#">Browse Jobs</a></li>
+                    <li><a href="#">Job Categories</a></li>
+                    <li><a href="#">Create Account</a></li>
+                </ul>
+
+            </div>
+
+            <div class="col-lg-2 col-md-4 mb-4">
+
+                <h5>Company</h5>
+
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+
+            </div>
+
+            <div class="col-lg-4 col-md-4 mb-4">
+
+                <h5>Contact</h5>
+
+                <p>info@atsjobportal.com</p>
+                <p>+91 9876543210</p>
+                <p>New Delhi, India</p>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="text-center">
+            © 2026 ATS JobPortal. All rights reserved.
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

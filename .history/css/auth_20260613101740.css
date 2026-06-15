@@ -1,0 +1,558 @@
+
+
+/* register page */
+
+/* No Scroll Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background: #f8faff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Fixed screen height */
+    width: 100vw;
+    overflow: hidden; /* Strict NO scroll globally */
+    padding: 15px;
+}
+
+.main-wrapper {
+    width: 100%;
+    max-width: 440px; /* Thoda compact wide width */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* App Icon Container */
+.app-icon {
+    background: #1a62ff;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px auto;
+    box-shadow: 0 6px 12px rgba(26, 98, 255, 0.15);
+}
+.app-icon svg { width: 22px; height: 22px; }
+
+/* Headings Custom Style */
+.heading-container h1 {
+    font-size: 22px;
+    color: #0f172a;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+.heading-container p {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+/* Custom Step Progress Bar */
+.step-indicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 6px;
+}
+.step-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    font-weight: 500;
+}
+.step-item .icon {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 600;
+}
+.line {
+    height: 2px;
+    width: 35px;
+    background: #e2e8f0;
+}
+.line.filled { background: #10b981; }
+
+/* Step-States Color Logic */
+.step-item.completed .icon { background: #10b981; color: white; }
+.step-item.completed .label { color: #94a3b8; }
+.step-item.content-active .icon { background: #1a62ff; color: white; }
+.step-item.content-active .label { color: #1a62ff; font-weight: 600; }
+.step-item.pending .icon { background: #e2e8f0; color: #94a3b8; }
+.step-item.pending .label { color: #94a3b8; }
+
+/* Compact Registration Form Card */
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px 24px; /* Reduced padding to avoid overflow */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    text-align: left;
+}
+
+/* Step Layout Switch Engine */
+.form-step { display: none; }
+.form-step.current-step { display: block; }
+
+/* Input Elements Spacing Treatment */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px; /* Tight margins to save layout height */
+}
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+label {
+    font-size: 11px;
+    color: #475569;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+input, select {
+    padding: 10px 12px; /* Sleek sleek input sizes */
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 13.5px;
+    color: #1e293b;
+    outline: none;
+    background: #fff;
+}
+input:focus, select:focus {
+    border-color: #1a62ff;
+}
+
+/* OTP Block Elements */
+.otp-heading {
+    text-align: center;
+    display: block;
+    font-size: 13px;
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+.otp-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+.otp-box {
+    width: 44px;
+    height: 46px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+/* Counter & Resend Trigger Zone */
+.timer-zone {
+    text-align: center;
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 18px;
+}
+.timer-zone strong { color: #1a62ff; }
+.resend-link {
+    background: none;
+    border: none;
+    color: #1a62ff;
+    font-weight: 600;
+    cursor: pointer;
+}
+.resend-link.disabled { color: #94a3b8; cursor: not-allowed; }
+
+/* CTA Primary Button Styling */
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: #1a62ff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+.btn-primary:hover { background: #1553db; }
+
+/* Back Navigation Link */
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.demo-footer {
+    font-size: 11px;
+    color: #94a3b8;
+    margin-top: 12px;
+}
+/* succes message */
+/* Success Animation Icon Setup */
+.success-icon-wrapper {
+    background: #ecfdf5;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    animation: scaleUp 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes scaleUp {
+    from { transform: scale(0); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+
+/* login page */
+
+/* No Scroll Core Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background: #f8faff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    padding: 15px;
+}
+.login-container{
+    width:100%;
+    height:100vh;
+    display:flex;
+}
+
+.left-panel{
+    width:60%;
+    padding:50px;
+    background:linear-gradient(
+        135deg,
+        #1d4ed8,
+        #2563eb,
+        #0ea5e9
+    );
+
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:50px;
+}
+
+.brand-icon{
+    width:60px;
+    height:60px;
+    border-radius:15px;
+    background:rgba(255,255,255,.15);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+}
+
+.brand h2{
+    font-size:32px;
+}
+
+.brand p{
+    opacity:.8;
+}
+
+.hero-content h1{
+    font-size:55px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    max-width:500px;
+    line-height:1.8;
+    opacity:.9;
+}
+
+.job-cards{
+    margin-top:40px;
+}
+
+.job-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(10px);
+    padding:18px 20px;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+
+.job-card span{
+    color:#86efac;
+    font-weight:700;
+}
+
+.stats{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.stat-box{
+    background:rgba(255,255,255,.12);
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.stat-box h3{
+    font-size:24px;
+}
+
+.stat-box span{
+    font-size:13px;
+    opacity:.8;
+}
+
+
+/* right panel */
+
+.main-wrapper {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+/* App Icon Container */
+.app-icon {
+    background: #1a62ff;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px auto;
+    box-shadow: 0 6px 12px rgba(26, 98, 255, 0.15);
+}
+.app-icon svg { width: 22px; height: 22px; }
+
+/* Headings Styling */
+.heading-container h1 {
+    font-size: 24px;
+    color: #0f172a;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+.heading-container p {
+    font-size: 13.5px;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* Premium Card Container */
+.auth-screen .card {
+    background: rgb(159, 47, 47);
+    border-radius: 16px;
+    padding: 28px 24px;
+    box-shadow: 0 120px 325px rgba(0, 0, 0, 0.07), 2px 5px 150px rgba(22, 21, 21, 0.04);
+    border: 3px solid rgba(12, 13, 14, 0.8);
+    text-align: left;
+}
+
+.form-step { display: none; }
+.form-step.current-step { display: block; }
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px;
+}
+
+label {
+    font-size: 12px;
+    color: #475569;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+/* Unique Dropdown + Input Flex Container */
+.phone-input-container {
+    display: flex;
+    gap: 8px;
+}
+
+.country-select {
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #f8fafc;
+    font-size: 14px;
+    color: #1e293b;
+    outline: none;
+    cursor: pointer;
+}
+
+.phone-input-container input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #1e293b;
+    outline: none;
+}
+input:focus, .country-select:focus {
+    border-color: #1a62ff;
+}
+
+/* Small Subtext */
+.info-text {
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 18px;
+}
+
+/* Switch Page Signup Link */
+.switch-mode {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 13px;
+    color: #64748b;
+}
+.switch-mode a {
+    color: #1a62ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+.switch-mode a:hover { text-decoration: underline; }
+
+/* 6-box OTP Setup */
+.otp-heading {
+    text-align: center;
+    display: block;
+    font-size: 13px;
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+.otp-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+.otp-box {
+    width: 44px;
+    height: 46px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    outline: none;
+}
+.otp-box:focus { border-color: #1a62ff; }
+
+/* Timer Style */
+.timer-zone {
+    text-align: center;
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 18px;
+}
+.timer-zone strong { color: #1a62ff; }
+.resend-link {
+    background: none;
+    border: none;
+    color: #1a62ff;
+    font-weight: 600;
+    cursor: pointer;
+}
+.resend-link.disabled { color: #94a3b8; cursor: not-allowed; }
+
+/* Action CTA Primary Button */
+.btn-primary {
+    width: 100%;
+    padding: 13px;
+    background: #1a62ff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.btn-primary:hover { background: #1553db; }
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #64748b;
+    cursor: pointer;
+}
+
+/* Success Animation Icon */
+.success-icon-wrapper {
+    background: #ecfdf5;
+    width: 74px;
+    height: 74px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    animation: scaleUp 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes scaleUp {
+    from { transform: scale(0); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}

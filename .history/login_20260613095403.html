@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Welcome Back</title>
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+<div class="main-wrapper">
+
+    <div class="left-panel">
+        <h1>Your Dream Job<br>Is One Step Away</h1>
+
+        <div class="job-card">
+            <h4>React Developer</h4>
+            <span>₹18 LPA</span>
+        </div>
+
+        <div class="job-card">
+            <h4>UI/UX Designer</h4>
+            <span>₹10 LPA</span>
+        </div>
+
+        <div class="job-card">
+            <h4>Data Analyst</h4>
+            <span>₹15 LPA</span>
+        </div>
+    </div>
+
+    <div class="right-panel">
+
+        <div class="login-box">
+
+
+
+
+        <div class="app-icon" id="top-app-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="white">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.214.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 0 0 .75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 0 0-3.413-.387m4.5 8a2.18 2.18 0 0 1-.75 1.661m0-1.661a2.18 2.18 0 0 1-.749-1.661V5.79c0-1.074-.755-2.006-1.819-2.168a48.116 48.116 0 0 0-4.923-.41m4.922 4.148-.255-.008a48.11 48.11 0 0 0-3.414-.387m0 0a2.18 2.18 0 0 0-1.662.75l-1.661 1.661a2.18 2.18 0 0 1-1.661.75H10.5a2.18 2.18 0 0 1-1.661-.75L7.178 6.54a2.18 2.18 0 0 0-1.661-.75V4.705c0-1.074.755-2.007 1.818-2.169a48.11 48.11 0 0 1 4.923-.41c1.063 0 2.019.832 2.169 1.905l.254 2.418Z" />
+            </svg>
+        </div>
+
+        <div class="heading-container">
+            <h1 id="main-title">Welcome Back!</h1>
+            <p id="sub-title">Enter your phone number to sign in</p>
+        </div>
+
+        <div class="card">
+            <form action="index.html" id="loginForm"  > 
+                
+                <div class="form-step current-step" id="step-1">
+                    <div class="input-group">
+                        <label>Phone Number</label>
+                        <div class="phone-input-container">
+                            <select class="country-select">
+                                <option value="+91">🇮🇳 +91</option>
+                                <option value="+91">PK +92</option>
+                                <option value="+1">🇺🇸 +1</option>
+                            </select>
+                            <input type="tel" id="phone" placeholder="Enter number"  pattern="[0-9]{10}">
+                        </div>
+                    </div>
+                    <p class="info-text">We'll send a one-time code to this number</p>
+                    <button type="button" class="btn-primary" onclick="validateAndGo(1, 2)">Send OTP</button>
+                    
+                    <div class="switch-mode">
+                        Don't have an account? <a href="register.html">Sign Up Free</a>
+                    </div>
+                </div>
+
+                <div class="form-step" id="step-2">
+                    <label class="otp-heading">Enter 6-Digit OTP</label>
+                    <div class="otp-wrapper">
+                        <input type="text" class="otp-box" maxlength="1" id="otp1" oninput="moveNext(this,'otp2')" onkeydown="movePrev(event,this)" required>
+                        <input type="text" class="otp-box" maxlength="1" id="otp2" oninput="moveNext(this,'otp3')" onkeydown="movePrev(event,this)" required>
+                        <input type="text" class="otp-box" maxlength="1" id="otp3" oninput="moveNext(this,'otp4')" onkeydown="movePrev(event,this)" required>
+                        <input type="text" class="otp-box" maxlength="1" id="otp4" oninput="moveNext(this,'otp5')" onkeydown="movePrev(event,this)" required>
+                        <input type="text" class="otp-box" maxlength="1" id="otp5" oninput="moveNext(this,'otp6')" onkeydown="movePrev(event,this)" required>
+                        <input type="text" class="otp-box" maxlength="1" id="otp6" onkeydown="movePrev(event,this)" required>
+                    </div>
+
+                    <div class="timer-zone">
+                        <span id="countdown-text">Resend in <strong id="timer-sec">30s</strong></span>
+                        <button type="button" id="resend-action" class="resend-link disabled" disabled onclick="triggerTimer()">Resend OTP</button>
+                    </div>
+
+                    <button type="submit" class="btn-primary"> Verify & Login</button>
+
+                    <span class="back-link" onclick="goToStep(1)">‹ Change phone number</span>
+                </div>
+
+                <div class="form-step" id="step-success" style="text-align: center; padding: 20px 0;">
+                    <div class="success-icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="#10b981" style="width: 50px; height: 50px;">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                        </svg>
+                    </div>
+                    <h3 style="color: #0f172a; font-size: 20px; font-weight: 700; margin-top: 15px;">Login Successful!</h3>
+                    <p style="color: #64748b; font-size: 14px; margin-top: 8px;">Welcome back to your dashboard.</p>
+                </div>
+
+            </form>
+        </div>
+    </div>
+    </div><
+    <script>
+        let interval;
+        
+
+        function validateAndGo(currentStep, nextStep) {
+
+            if (currentStep === 1) {
+
+                const phoneInput = document.getElementById('phone');
+                const phone = phoneInput.value.trim();
+
+                if (phone === '') {
+                    phoneInput.setCustomValidity('Please fill out this field.');
+                    phoneInput.reportValidity();
+                    return;
+                }
+
+                if (!/^\d{10}$/.test(phone)) {
+                    phoneInput.setCustomValidity('Please enter 10-digit numeric number');
+                    phoneInput.reportValidity();
+                    return;
+                }
+
+                phoneInput.setCustomValidity('');
+            }
+
+            goToStep(nextStep);
+        }
+
+        function goToStep(step) {
+            document.querySelectorAll('.form-step').forEach(el => {
+                el.classList.remove('current-step');
+            });
+
+            document.getElementById(`step-${step}`).classList.add('current-step');
+
+            const title = document.getElementById('main-title');
+            const sub = document.getElementById('sub-title');
+            const phoneVal = document.getElementById('phone').value;
+
+            if (step === 1) {
+                title.innerText = "Welcome Back!";
+                sub.innerText = "Enter your phone number to sign in";
+            } else if (step === 2) {
+                title.innerText = "Verify Your Number";
+                sub.innerText = `Enter the code sent to ${phoneVal}`;
+                triggerTimer();
+            }
+        }
+        function moveNext(current, nextFieldId) {
+            if (current.value.length >= 1 && nextFieldId) {
+                document.getElementById(nextFieldId).focus();
+            }
+        }
+
+        function movePrev(event, current) {
+
+            if (event.key === "Backspace") {
+
+                if (current.value === "") {
+
+                    const prev = current.previousElementSibling;
+
+                    if (prev) {
+                        prev.focus();
+                        prev.value = "";
+                    }
+                }
+            }
+        }
+
+        function triggerTimer() {
+            let time = 60;
+            const timerTxt = document.getElementById('countdown-text');
+            const actionBtn = document.getElementById('resend-action');
+            actionBtn.classList.add('disabled');
+            actionBtn.disabled = true;
+            timerTxt.style.display = 'inline';
+
+            clearInterval(interval);
+            interval = setInterval(() => {
+                time--;
+                document.getElementById('timer-sec').innerText = time + 's';
+                if(time <= 0){
+                    clearInterval(interval);
+                    timerTxt.style.display = 'none';
+                    actionBtn.classList.remove('disabled');
+                    actionBtn.disabled = false;
+                }
+            }, 1000);
+        }
+
+    </script>
+</body>
+</html>

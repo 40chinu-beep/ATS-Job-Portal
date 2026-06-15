@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Welcome Back</title>
+    <link rel="stylesheet" href="css/auth.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="../index.html">
+            <i class="fa-solid fa-briefcase text-primary"></i>
+            ATS JobPortal
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">
+                        <i class="fa-solid fa-house"></i>
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="jobs.html">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        Search Jobs
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="categories.html">
+                        <i class="fa-solid fa-layer-group"></i>
+                        Categories
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">
+                        <i class="fa-solid fa-briefcase"></i>
+                        Services
+                    </a>
+                </li>
+
+                <li class="nav-item me-4">
+                    <a class="nav-link" href="about.html">
+                        <i class="fa-solid fa-circle-info"></i>
+                        About
+                    </a>
+                </li>
+
+                <li class="nav-item ">
+                    <a class="notification-icon" href="#">
+                        <i class="fa-regular fa-bell">
+                        <span class="notification-dot"></span></i>
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="dropdown">
+
+                <button class="btn btn-primary dropdown-toggle px-4"
+                        type="button"
+                        data-bs-toggle="dropdown">
+
+                    <i class="fa-solid fa-user me-2"></i>
+                    Sachin Yadav
+
+                </button>
+
+                <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+
+                    <li>
+                        <a class="dropdown-item" href="#">
+                            <i class="fa-regular fa-user me-2"></i>
+                            Profile
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="dropdown-item" href="#">
+                            <i class="fa-regular fa-bookmark me-2"></i>
+                            Saved Jobs
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="dropdown-item" href="#">
+                            <i class="fa-solid fa-gear me-2"></i>
+                            Settings
+                        </a>
+                    </li>
+
+                    <li><hr class="dropdown-divider"></li>
+
+                    <li>
+                        <a class="dropdown-item text-danger" href="login.html">
+                            <i class="fa-solid fa-right-from-bracket me-2"></i>
+                            Logout
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="login-container">
+
+    <!-- LEFT PANEL -->
+    <div class="left-panel">
+
+        <div class="brand">
+            <div class="brand-icon">💼</div>
+            <div>
+                <h2>JobPortal</h2>
+                <p>India's #1 Job Platform</p>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <h1>Join 85,000+ <br> Successful Candidates</h1>
+
+            <p>
+                Free account banano aur India ke best employers ke sath directly connect karo.Apni career start karo aaj hi!
+            </p>
+        </div>
+
+        <section class="features-list">
+            <div class="feature-item">
+                <div class="icon-left search-bg"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <div class="feature-text">Access 12,000+ live jobs instantly</div>
+                <div class="icon-right"><i class="fa-regular fa-circle-check"></i></div>
+            </div>
+            <div class="feature-item">
+                <div class="icon-left building-bg"><i class="fa-solid fa-building"></i></div>
+                <div class="feature-text">Get discovered by 3,200+ companies</div>
+                <div class="icon-right"><i class="fa-regular fa-circle-check"></i></div>
+            </div>
+            <div class="feature-item">
+                <div class="icon-left track-bg"><i class="fa-solid fa-chart-line"></i></div>
+                <div class="feature-text">Track all your applications in one place</div>
+                <div class="icon-right"><i class="fa-regular fa-circle-check"></i></div>
+            </div>
+            <div class="feature-item">
+                <div class="icon-left ai-bg"><i class="fa-solid fa-bolt"></i></div>
+                <div class="feature-text">AI-powered job recommendations</div>
+                <div class="icon-right"><i class="fa-regular fa-circle-check"></i></div>
+            </div>
+            <div class="feature-item">
+                <div class="icon-left free-bg"><i class="fa-solid fa-shield-halved"></i></div>
+                <div class="feature-text">100% free — no hidden charges</div>
+                <div class="icon-right"><i class="fa-regular fa-circle-check"></i></div>
+            </div>
+        </section>
+
+        <section class="testimonial-card">
+            <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"3 hafte mein dream job mil gaya. JobPortal ne sab kuch asan kar diya!"</p>
+            <div class="user-info">
+                <div class="avatar">ZM</div>
+                <div class="user-details">
+                    <h4>Zainab M.</h4>
+                    <p>Software Engineer · TechCorp PK</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="hero-footer">
+            <div class="avatar-group">
+                <span class="dot p1"></span>
+                <span class="dot p2"></span>
+                <span class="dot p3"></span>
+                <span class="dot p4"></span>
+            </div>
+            <div class="footer-text">+2,400 joined this week</div>
+        </footer>
+
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right-panel">
+        <div class="main-wrapper">
+            <div class="app-icon" id="top-app-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="white">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.214.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 0 0 .75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 0 0-3.413-.387m4.5 8a2.18 2.18 0 0 1-.75 1.661m0-1.661a2.18 2.18 0 0 1-.749-1.661V5.79c0-1.074-.755-2.006-1.819-2.168a48.116 48.116 0 0 0-4.923-.41m4.922 4.148-.255-.008a48.11 48.11 0 0 0-3.414-.387m0 0a2.18 2.18 0 0 0-1.662.75l-1.661 1.661a2.18 2.18 0 0 1-1.661.75H10.5a2.18 2.18 0 0 1-1.661-.75L7.178 6.54a2.18 2.18 0 0 0-1.661-.75V4.705c0-1.074.755-2.007 1.818-2.169a48.11 48.11 0 0 1 4.923-.41c1.063 0 2.019.832 2.169 1.905l.254 2.418Z" />
+                </svg>
+            </div>
+
+            <div class="heading-container">
+                <h1 id="main-title">Create Your Account</h1>
+                <p id="sub-title">Enter your phone number to get started</p>
+            </div>
+
+            <div class="step-indicator" id="step-bar">
+                <div class="step-item content-active" id="dot-1">
+                    <span class="icon">1</span> <span class="label">Phone</span>
+                </div>
+                <div class="line" id="line-1"></div>
+                <div class="step-item pending" id="dot-2">
+                    <span class="icon">2</span> <span class="label">Verify</span>
+                </div>
+                <div class="line" id="line-2"></div>
+                <div class="step-item pending" id="dot-3">
+                    <span class="icon">3</span> <span class="label">Profile</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <form id="multiStepForm" onsubmit="handleFormSubmit(event)">
+                    
+                    <div class="form-step current-step" id="step-1">
+                        <div class="input-group">
+                            <label>Phone Number</label>
+                            <div class="phone-input-container">
+                                <select class="country-select">
+                                    <option value="+91">🇮🇳 +91</option>
+                                    <option value="+91">PK +92</option>
+                                    <option value="+1">🇺🇸 +1</option>
+                                </select>
+                                <input type="tel" id="phone" placeholder="Enter number"  pattern="[0-9]{10}">
+                            </div>
+                        </div>
+                        <button type="button" class="btn-primary" onclick="validateAndGo(1, 2)">Get OTP</button>
+                        <div id="extra-links">
+                            
+                            <!-- OR Divider -->
+                            <div class="or-divider">
+                                <span>OR</span>
+                            </div>
+
+                            <!-- Browse Jobs Button -->
+                            <a href="jobs.html" class="browse-btn">
+                                🔍 Browse Jobs Without Sign Up
+                            </a>
+
+                            <!-- Create Account -->
+                            <div class="new-user">
+                                Already have an account?
+                                <a href="login.html">Sign In</a>
+                            </div>
+                                <!-- Bottom Divider -->
+                            <div class="bottom-divider"></div>
+
+                            <!-- Footer Links -->
+                            <div class="quick-links">
+                                <a href="index.html">Home</a>
+                                <a href="jobs.html">Browse Jobs</a>
+                                <a href="categories.html">Categories</a>
+                                <a href="services.html">Services</a>
+                                <a href="about.html">About</a>
+                            </div>
+
+                        </div>
+                    </div>
+                <!-- </div> -->
+
+
+
+                    <div class="form-step" id="step-2">
+                        <label class="otp-heading">Enter 6-Digit OTP</label>
+                        <div class="otp-wrapper">
+                            <input type="text" class="otp-box" maxlength="1" oninput="moveNext(this, 'otp2')" id="otp1" onkeydown="movePrev(event,this)"  required>
+                            <input type="text" class="otp-box" maxlength="1" oninput="moveNext(this, 'otp3')" id="otp2" onkeydown="movePrev(event,this)"  required>
+                            <input type="text" class="otp-box" maxlength="1" oninput="moveNext(this, 'otp4')" id="otp3" onkeydown="movePrev(event,this)"  required>
+                            <input type="text" class="otp-box" maxlength="1" oninput="moveNext(this, 'otp5')" id="otp4" onkeydown="movePrev(event,this)"  required>
+                            <input type="text" class="otp-box" maxlength="1" oninput="moveNext(this, 'otp6')" id="otp5" onkeydown="movePrev(event,this)"  required>
+                            <input type="text" class="otp-box" maxlength="1" id="otp6" onkeydown="movePrev(event,this)"  required>
+                        </div>
+
+                        <div class="timer-zone">
+                            <span id="countdown-text">Resend in <strong id="timer-sec">30s</strong></span>
+                            <button type="button" id="resend-action" class="resend-link disabled" disabled onclick="triggerTimer()">Resend OTP</button>
+                        </div>
+
+                        <button type="button" class="btn-primary btn-icon" onclick="validateAndGo(2, 3)">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width:18px;height:18px;"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg>
+                            Verify OTP
+                        </button>
+
+                        <span class="back-link" onclick="goToStep(1)">‹ Change phone number</span>
+                    </div>
+
+                    <div class="form-step" id="step-3">
+                        <div class="input-group">
+                            <label>Full Name</label>
+                            <input type="text" id="fullname" placeholder="John Doe" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>City</label>
+                                <input type="text" id="city" placeholder="Mumbai" required>
+                            </div>
+                            <div class="input-group">
+                                <label>Email Address</label>
+                                <input type="email" id="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Describe Job Title</label>
+                            <input type="text" id="jobtitle" placeholder="e.g. Frontend Developer" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>Experience</label>
+                                <select id="exp" required>
+                                    <option value="" disabled selected>Select Experience</option>
+                                    <option value="fresher">Fresher (0 Years)</option>
+                                    <option value="1">1 - 2 Years</option>
+                                    <option value="3">3 - 5 Years</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label>Highest Qualification</label>
+                                <select id="qual" required>
+                                    <option value="" disabled selected>Select Qualification</option>
+                                    <option value="hs">High School</option>
+                                    <option value="ug">Bachelor's Degree</option>
+                                    <option value="pg">Master's Degree</option>
+                                </select>
+                            </div>
+                        </div>
+                        <a href="index.html" type="submit" class="btn-primary" >Submit Profile</a>
+                        <span class="back-link" onclick="goToStep(2)">‹ Back to Verification</span>
+                    </div>
+
+                    <div class="form-step" id="step-success" style="text-align: center; padding: 20px 0;">
+                        <div class="success-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="#10b981" style="width: 50px; height: 50px;">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                            </svg>
+                        </div>
+                        <h3 style="color: #0f172a; font-size: 20px; font-weight: 700; margin-top: 15px;">Thank You!</h3>
+                        <p style="color: #64748b; font-size: 14px; margin-top: 8px;">Your account has been created successfully. You can now log in to explore jobs.</p>
+                    </div>
+
+                </form>
+                <p class="demo-footer" id="demo-text">Demo: Enter any number → any 6 digits → fill profile</p>
+
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    let interval;
+    
+    // Smart Validation Logic before going to next step
+    function validateAndGo(currentStep, nextStep) {
+        if (currentStep === 1) {
+            const phoneInput = document.getElementById('phone');
+            if (!phoneInput.checkValidity()) {
+                phoneInput.reportValidity(); // Agat number 10 digits ka nahi h toh error popup dikhega
+                return;
+            }
+        }
+        if (currentStep === 2) {
+            // Cheking if all 6 boxes are filled
+            let valid = true;
+            for(let i=1; i<=6; i++) {
+                if(!document.getElementById(`otp${i}`).value) {
+                    valid = false;
+                    document.getElementById(`otp${i}`).focus();
+                    break;
+                }
+            }
+            if(!valid) return;
+        }
+        
+        goToStep(nextStep);
+    }
+
+    function goToStep(step) {
+        document.querySelectorAll('.form-step').forEach(el => el.classList.remove('current-step'));
+        
+        if(step === 'success') {
+            document.getElementById('step-success').classList.add('current-step');
+            return;
+        }
+        // show particular page 
+        if(step === 1) {
+            document.getElementById('extra-links').style.display = 'block';
+        }
+
+        if(step === 2) {
+            document.getElementById('extra-links').style.display = 'none';
+        }
+
+        document.getElementById(`step-${step}`).classList.add('current-step');
+
+        const title = document.getElementById('main-title');
+        const sub = document.getElementById('sub-title');
+        const phoneVal = document.getElementById('phone').value || '+92 3547657688';
+
+        if(step === 1) {
+            title.innerText = "Create Your Account";
+            sub.innerText = "Enter your phone number to get started";
+            updateIndicators('content-active', 'pending', 'pending', false, false);
+        } else if(step === 2) {
+            title.innerText = "Verify Your Number";
+            sub.innerText = `OTP sent to ${phoneVal}`;
+            updateIndicators('completed', 'content-active', 'pending', true, false);
+            triggerTimer();
+        } else if(step === 3) {
+            title.innerText = "Complete Your Profile";
+            sub.innerText = "Almost done! Tell us about yourself";
+            updateIndicators('completed', 'completed', 'content-active', true, true);
+        }
+    }
+
+    function updateIndicators(d1, d2, d3, l1, l2) {
+        const dot1 = document.getElementById('dot-1'), dot2 = document.getElementById('dot-2'), dot3 = document.getElementById('dot-3');
+        const line1 = document.getElementById('line-1'), line2 = document.getElementById('line-2');
+        
+        dot1.className = `step-item ${d1}`; dot1.querySelector('.icon').innerText = d1==='completed'?'✓':'1';
+        dot2.className = `step-item ${d2}`; dot2.querySelector('.icon').innerText = d2==='completed'?'✓':'2';
+        dot3.className = `step-item ${d3}`; dot3.querySelector('.icon').innerText = d3==='completed'?'✓':'3';
+
+        l1 ? line1.classList.add('filled') : line1.classList.remove('filled');
+        l2 ? line2.classList.add('filled') : line2.classList.remove('filled');
+    }
+
+    function moveNext(current, nextFieldId) {
+        if (current.value.length >= 1 && nextFieldId) {
+            document.getElementById(nextFieldId).focus();
+        }
+    }
+
+    function triggerTimer() {
+        let time = 30;
+        const timerTxt = document.getElementById('countdown-text');
+        const actionBtn = document.getElementById('resend-action');
+        actionBtn.classList.add('disabled');
+        actionBtn.disabled = true;
+        timerTxt.style.display = 'inline';
+
+        clearInterval(interval);
+        interval = setInterval(() => {
+            time--;
+            document.getElementById('timer-sec').innerText = time + 's';
+            if(time <= 0){
+                clearInterval(interval);
+                timerTxt.style.display = 'none';
+                actionBtn.classList.remove('disabled');
+                actionBtn.disabled = false;
+            }
+        }, 1000);
+    }
+
+    // Final Submit Controller
+    function handleFormSubmit(event) {
+        event.preventDefault(); // Stop page reload completely
+        
+        // 1. Hide Top Layout Extras
+        document.getElementById('top-app-icon').style.display = 'none';
+        document.getElementById('step-bar').style.display = 'none';
+        document.getElementById('demo-text').style.display = 'none';
+
+        // 2. Adjust Headlines
+        document.getElementById('main-title').innerText = "Registration Successful!";
+        document.getElementById('sub-title').innerText = "Welcome aboard!";
+
+        // 3. Move directly to Success Screen Box
+        goToStep('success');
+    }
+
+        goToStep(1);
+
+            function movePrev(event, current) {
+
+            if (event.key === "Backspace") {
+
+                if (current.value === "") {
+
+                    const prev = current.previousElementSibling;
+
+                    if (prev) {
+                        prev.focus();
+                        prev.value = "";
+                    }
+                }
+            }
+        }
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

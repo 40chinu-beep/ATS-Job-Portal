@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Your Number</title>
+    <link rel="stylesheet" href="cssstyle.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <div class="app-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="white">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.214.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 0 0 .75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 0 0-3.413-.387m4.5 8a2.18 2.18 0 0 1-.75 1.661m0-1.661a2.18 2.18 0 0 1-.749-1.661V5.79c0-1.074-.755-2.006-1.819-2.168a48.116 48.116 0 0 0-4.923-.41m4.922 4.148-.255-.008a48.11 48.11 0 0 0-3.414-.387m0 0a2.18 2.18 0 0 0-1.662.75l-1.661 1.661a2.18 2.18 0 0 1-1.661.75H10.5a2.18 2.18 0 0 1-1.661-.75L7.178 6.54a2.18 2.18 0 0 0-1.661-.75V4.705c0-1.074.755-2.007 1.818-2.169a48.11 48.11 0 0 1 4.923-.41c1.063 0 2.019.832 2.169 1.905l.254 2.418Z" />
+            </svg>
+        </div>
+
+        <div class="heading-container">
+            <h1 id="main-title">Create Your Account</h1>
+            <p id="sub-title">Enter your phone number to get started</p>
+        </div>
+
+        <div class="step-indicator">
+            <div class="step-item content-active" id="dot-1">
+                <span class="icon">1</span> <span class="label">Phone</span>
+            </div>
+            <div class="line" id="line-1"></div>
+            <div class="step-item pending" id="dot-2">
+                <span class="icon">2</span> <span class="label">Verify</span>
+            </div>
+            <div class="line" id="line-2"></div>
+            <div class="step-item pending" id="dot-3">
+                <span class="icon">3</span> <span class="label">Profile</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <form id="multiStepForm">
+                
+                <div class="form-step current-step" id="step-1">
+                    <div class="input-group">
+                        <label>Phone Number</label>
+                        <input type="tel" id="phone" placeholder="Enter 10 digit number" required pattern="[0-9]{10}">
+                    </div>
+                    <button type="button" class="btn-primary" onclick="goToStep(2)">Get OTP</button>
+                </div>
+
+                <div class="form-step" id="step-2">
+                    <label class="otp-heading">Enter 6-Digit OTP</label>
+                    <div class="otp-wrapper">
+                        <input type="text" class="otp-box" maxlength="1" oninput="moveNext(this, 'otp2')" id="otp1">
+                        <input type="text" class="otp-box" maxlength="1" oninput="moveNext(this, 'otp3')" id="otp2">
+                        <input type="text" class="otp-box" maxlength="1" oninput="moveNext(this, 'otp4')" id="otp3">
+                        <input type="text" class="otp-box" maxlength="1" oninput="moveNext(this, 'otp5')" id="otp4">
+                        <input type="text" class="otp-box" maxlength="1" oninput="moveNext(this, 'otp6')" id="otp5">
+                        <input type="text" class="otp-box" maxlength="1" id="otp6">
+                    </div>
+
+                    <div class="timer-zone">
+                        <span id="countdown-text">Resend in <strong id="timer-sec">60s</strong></span>
+                        <button type="button" id="resend-action" class="resend-link disabled" disabled onclick="triggerTimer()">Resend OTP</button>
+                    </div>
+
+                    <button type="button" class="btn-primary btn-icon" onclick="goToStep(3)">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width:18px;height:18px;"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg>
+                        Verify OTP
+                    </button>
+
+                    <span class="back-link" onclick="goToStep(1)">‹ Change phone number</span>
+                </div>
+
+                <div class="form-step" id="step-3">
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>City</label>
+                            <input type="text" placeholder="Mumbai" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Describe Job Title</label>
+                        <input type="text" placeholder="e.g. Frontend Developer" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>Experience</label>
+                            <select required>
+                                <option value="" disabled selected>Select Experience</option>
+                                <option>Fresher (0 Years)</option>
+                                <option>1 - 2 Years</option>
+                                <option>3 - 5 Years</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Highest Qualification</label>
+                            <select required>
+                                <option value="" disabled selected>Select Qualification</option>
+                                <option>High School</option>
+                                <option>Bachelor's Degree</option>
+                                <option>Master's Degree</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Submit Profile</button>
+                    <span class="back-link" onclick="goToStep(2)">‹ Back to Verification</span>
+                </div>
+
+            </form>
+        </div>
+        <p class="demo-footer">Demo: Enter any number → any 6 digits → fill profile</p>
+    </div>
+
+    <script>
+        let interval;
+        
+        function goToStep(step) {
+            document.querySelectorAll('.form-step').forEach(el => el.classList.remove('current-step'));
+            document.getElementById(`step-${step}`).classList.add('current-step');
+
+            const title = document.getElementById('main-title');
+            const sub = document.getElementById('sub-title');
+            const phoneVal = document.getElementById('phone').value || '+92 3547657688';
+
+            if(step === 1) {
+                title.innerText = "Create Your Account";
+                sub.innerText = "Enter your phone number to get started";
+                updateIndicators('content-active', 'pending', 'pending', false, false);
+            } else if(step === 2) {
+                title.innerText = "Verify Your Number";
+                sub.innerText = `OTP sent to ${phoneVal}`;
+                updateIndicators('completed', 'content-active', 'pending', true, false);
+                triggerTimer();
+            } else if(step === 3) {
+                title.innerText = "Complete Your Profile";
+                sub.innerText = "Almost done! Tell us about yourself";
+                updateIndicators('completed', 'completed', 'content-active', true, true);
+            }
+        }
+
+        function updateIndicators(d1, d2, d3, l1, l2) {
+            const dot1 = document.getElementById('dot-1'), dot2 = document.getElementById('dot-2'), dot3 = document.getElementById('dot-3');
+            const line1 = document.getElementById('line-1'), line2 = document.getElementById('line-2');
+            
+            dot1.className = `step-item ${d1}`; dot1.querySelector('.icon').innerText = d1==='completed'?'✓':'1';
+            dot2.className = `step-item ${d2}`; dot2.querySelector('.icon').innerText = d2==='completed'?'✓':'2';
+            dot3.className = `step-item ${d3}`; dot3.querySelector('.icon').innerText = d3==='completed'?'✓':'3';
+
+            l1 ? line1.classList.add('filled') : line1.classList.remove('filled');
+            l2 ? line2.classList.add('filled') : line2.classList.remove('filled');
+        }
+
+        function moveNext(current, nextFieldId) {
+            if (current.value.length >= 1 && nextFieldId) {
+                document.getElementById(nextFieldId).focus();
+            }
+        }
+
+        function triggerTimer() {
+            let time = 60;
+            const timerTxt = document.getElementById('countdown-text');
+            const actionBtn = document.getElementById('resend-action');
+            actionBtn.classList.add('disabled');
+            actionBtn.disabled = true;
+            timerTxt.style.display = 'inline';
+
+            clearInterval(interval);
+            interval = setInterval(() => {
+                time--;
+                document.getElementById('timer-sec').innerText = time + 's';
+                if(time <= 0){
+                    clearInterval(interval);
+                    timerTxt.style.display = 'none';
+                    actionBtn.classList.remove('disabled');
+                    actionBtn.disabled = false;
+                }
+            }, 1000);
+        }
+
+        document.getElementById('multiStepForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Form Successfully Submitted!');
+        });
+
+        goToStep(1);
+    </script>
+</body>
+</html>
